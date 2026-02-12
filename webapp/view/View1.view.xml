@@ -1,0 +1,37 @@
+<mvc:View
+    controllerName="com.sales.salesodata.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Table
+        id="salesTable"
+        items="{
+            path: '/SalesOrders',
+            parameters: {
+                expand: 'ToCustomer'
+            }
+        }">
+
+        <columns>
+            <Column><Text text="Order ID"/></Column>
+            <Column><Text text="Order Date"/></Column>
+            <Column><Text text="Amount"/></Column>
+            <Column><Text text="Status"/></Column>
+            <Column><Text text="Customer Name"/></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{OrderID}" />
+                    <Text text="{OrderDate}" />
+                    <Text text="{Amount}" />
+                    <Text text="{Status}" />
+                    
+                </cells>
+            </ColumnListItem>
+        </items>
+
+    </Table>
+
+</mvc:View>
